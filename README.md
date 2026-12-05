@@ -1,4 +1,4 @@
-# mini-project
+# HR-Workforce-Analytics
+An HR analytics project focused on exploring and analysing employee data to identify workforce trends, employee demographics, and key HR insights. Includes data cleaning, preprocessing, transformation, data modelling, and interactive dashboard development using Microsoft Excel and Power BI.
 ## Dashboard Visuals
- <img width="593" height="332" alt="image" src="https://github.com/user-attachments/assets/8998f619-6dee-43b7-bcee-9f0f3327fcff" />
-
+ 
