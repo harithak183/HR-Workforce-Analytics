@@ -66,7 +66,21 @@ Used Home → Find & Replace to correct other inconsistent text entries, whereve
   7. Repeat the process to replace `DataScience` with `Data Science`.
   8. Verify the updated Department column to ensure consistent naming.
 
-### 2.4 Data Filtering and Sorting
+  ### 2.4. Merging First Name and Last Name
+
+1. Insert a new column next to the **Last Name** column.
+2. Name the new column **Full Name**.
+3. Select the first data cell under the Full Name column.
+4. Enter the `CONCATENATE()` function to combine First Name and Last Name with a space between them.
+5. Press **Enter** to generate the full name.
+6. Use the fill handle (double-click the small square at the bottom-right corner of the cell) to apply the formula to all remaining rows.
+7. Verify the generated full names to ensure that First Name and Last Name are combined correctly.
+
+**Formula:**
+```excel
+=CONCATENATE(B2," ",C2)
+```
+### 2.5 Data Filtering and Sorting
 - Select the dataset and navigate to **Data → Filter** to enable column filters.
 - Use the filter dropdowns to display records based on specific conditions.
 - Apply sorting options such as **Sort A to Z**, **Sort Z to A**, **Smallest to Largest** or **Oldest to Newest**, depending on the column type.
