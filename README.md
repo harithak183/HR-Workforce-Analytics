@@ -19,5 +19,49 @@ The dataset was selected because of its relevance to workforce analytics and its
 ### Project Tools
 - Microsoft Excel – Data cleaning and preprocessing
 - Power BI – Data modelling, DAX calculations and interactive dashboard development
+
+  ## 2. Data Preprocessing Using Microsoft Excel
+
+Data preprocessing is performed on the raw HR dataset to improve data quality, maintain consistency and prepare the data for further analysis in Power BI.
+
+The following activities are carried out using Microsoft Excel.
+
+### 2.1 Duplicate Removal
+- Open the raw dataset in Microsoft Excel.
+- Select the entire dataset, including the column headers.
+- Navigate to the **Data** tab and select **Remove Duplicates** from the Data Tools group.
+- Select the columns to be considered when identifying duplicate records.
+- Ensure that **My data has headers** is selected.
+- Click **OK** to remove duplicate records.
+- Review the confirmation message to identify how many duplicate values were removed and how many unique records remain.
+
+### 2.2 Missing Value Handling
+- Used **Home → Find & Select → Go To Special → Blanks** and column filters to identify missing values.
+- Examined missing values in the **Marital Status** column.
+- Calculated the frequency of each category using `COUNTIF()`:
+  - Single: 20,929
+  - Married: 24,789
+  - Divorced: 3,882
+- Identified **Married** as the mode because it had the highest frequency.
+- Replaced the blank cells in the Marital Status column with **Married** using the Excel formula `=IF(E2="","Married",E2)`.
+- Copied the formula results and used **Paste Special → Values** to update the cleaned data.
+- Rechecked the column to verify that the missing values were handled appropriately.
+
+### 2.3 Data Standardization
+- Inspect columns for inconsistent formats and values.
+- Use **Home → Find & Replace** to correct inconsistent text entries.
+- Apply consistent date formats using **Home → Number Format → Date**.
+- Standardize text values using Excel functions such as `TRIM()`, `UPPER()`, `LOWER()` or `PROPER()`, wherever required.
+- Ensure that numerical columns use consistent number formats.
+
+### 2.4 Data Filtering and Sorting
+- Select the dataset and navigate to **Data → Filter** to enable column filters.
+- Use the filter dropdowns to display records based on specific conditions.
+- Apply sorting options such as **Sort A to Z**, **Sort Z to A**, **Smallest to Largest** or **Oldest to Newest**, depending on the column type.
+- Use filters and sorting to explore employee information and identify relevant patterns.
+
+
 ## Dashboard Visuals
+
+
  
