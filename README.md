@@ -47,12 +47,14 @@ The following activities are carried out using Microsoft Excel.
 - Copied the formula results and used **Paste Special → Values** to update the cleaned data.
 - Rechecked the column to verify that the missing values were handled appropriately.
 
-### 2.3 Data Standardization
-- Inspect columns for inconsistent formats and values.
-- Use **Home → Find & Replace** to correct inconsistent text entries.
-- Apply consistent date formats using **Home → Number Format → Date**.
-- Standardize text values using Excel functions such as `TRIM()`, `UPPER()`, `LOWER()` or `PROPER()`, wherever required.
-- Ensure that numerical columns use consistent number formats.
+2.3 Data Standardization
+Inspected columns for inconsistent text entries, date formats, and numerical formats.
+Standardized First Name and Last Name columns using the Excel PROPER() and TRIM() functions to ensure consistent capitalization and remove unnecessary leading or trailing spaces.
+Applied the following formula to the First Name and Last Name columns:
+=PROPER(TRIM(B2))
+Filled the formula down to apply the standardization across all employee records.
+Copied the cleaned results and used Paste Special → Values to replace the original values.
+Used Home → Find & Replace to correct other inconsistent text entries, wherever required.
 
 ### 2.4 Data Filtering and Sorting
 - Select the dataset and navigate to **Data → Filter** to enable column filters.
