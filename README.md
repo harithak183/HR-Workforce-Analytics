@@ -47,7 +47,7 @@ The following activities are carried out using Microsoft Excel.
 - Copied the formula results and used **Paste Special → Values** to update the cleaned data.
 - Rechecked the column to verify that the missing values were handled appropriately.
 
-2.3 Data Standardization
+### 2.3 Data Standardization
 Inspected columns for inconsistent text entries, date formats, and numerical formats.
 Standardized First Name and Last Name columns using the Excel PROPER() and TRIM() functions to ensure consistent capitalization and remove unnecessary leading or trailing spaces.
 Applied the following formula to the First Name and Last Name columns:
@@ -55,6 +55,16 @@ Applied the following formula to the First Name and Last Name columns:
 Filled the formula down to apply the standardization across all employee records.
 Copied the cleaned results and used Paste Special → Values to replace the original values.
 Used Home → Find & Replace to correct other inconsistent text entries, wherever required.
+
+### - **Department Name Standardization using Find & Replace:**
+  1. Select the Department column.
+  2. Navigate to **Home → Find & Select → Replace** or press `Ctrl + H`.
+  3. Enter `HR` in the **Find what** field.
+  4. Enter `Human Resources` in the **Replace with** field.
+  5. Open **Options** and enable **Match entire cell contents**.
+  6. Click **Replace All** to update the matching entries.
+  7. Repeat the process to replace `DataScience` with `Data Science`.
+  8. Verify the updated Department column to ensure consistent naming.
 
 ### 2.4 Data Filtering and Sorting
 - Select the dataset and navigate to **Data → Filter** to enable column filters.
