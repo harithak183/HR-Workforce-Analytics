@@ -80,6 +80,61 @@ Used Home → Find & Replace to correct other inconsistent text entries, whereve
 ```excel
 =CONCATENATE(B2," ",C2)
 ```
+
+### Creating Calculated Fields
+
+**a. Age Group Classification**
+
+1. Insert a new column named **Age Group** next to the Age column.
+2. Select the first data cell under Age Group.
+3. Enter the nested `IF()` formula to classify employees into age groups.
+4. Press **Enter** and apply the formula to all remaining records using the fill handle.
+5. Verify the age group classifications against the original Age column.
+
+**Formula:**
+
+```excel
+=IF(F2<25,"Under 25",IF(F2<35,"25-34",IF(F2<45,"35-44",IF(F2<55,"45-54","55+"))))
+```
+
+**b. Identifying Invalid Age Values Using Conditional Formatting**
+
+1. Select the original numeric Age column (`F2:F50002`).
+2. Navigate to **Home → Conditional Formatting → Highlight Cells Rules → Less Than**.
+3. Enter `18` and select **Red Fill** to highlight ages below 18.
+4. Create another Conditional Formatting rule using **Greater Than**.
+5. Enter `70` and select **Green Fill** to highlight ages above 70.
+6. Open **Conditional Formatting → Manage Rules** and verify that both rules apply to the original Age column.
+7. Review the highlighted records to identify potentially invalid age values.
+
+**Note:** Conditional Formatting is used to visually flag ages below 18 and above 70 for review. It does not automatically correct or remove invalid records.
+
+**c. Satisfaction Level Classification**
+
+1. Insert a new column next to the existing **Satisfaction Score** column.
+2. Name the new column **Satisfaction**.
+3. Select the first data cell under the Satisfaction column.
+4. Enter the nested `IF()` formula to classify employee satisfaction scores into different levels.
+5. Press **Enter** to generate the satisfaction category.
+6. Use the fill handle to apply the formula to all remaining records.
+7. Verify the generated satisfaction categories against the original Satisfaction Score column.
+
+**Formula:**
+
+```excel
+=IF(AY2>4.5,"Very High",IF(AY2>3.5,"High",IF(AY2>2.5,"Moderate","Low")))
+```
+
+**Satisfaction Classification:**
+
+| Satisfaction Score | Satisfaction Level |
+|---|---|
+| Above 4.5 | Very High |
+| Above 3.5 to 4.5 | High |
+| Above 2.5 to 3.5 | Moderate |
+| 2.5 or below | Low |
+
+
 ### 2.5 Data Filtering and Sorting
 - Select the dataset and navigate to **Data → Filter** to enable column filters.
 - Use the filter dropdowns to display records based on specific conditions.
