@@ -134,6 +134,30 @@ Used Home → Find & Replace to correct other inconsistent text entries, whereve
 | Above 2.5 to 3.5 | Moderate |
 | 2.5 or below | Low |
 
+### **Basic Salary Data Cleaning**
+
+**Issue Identified:**\
+During data validation, the Basic Salary column was found to contain non-positive values, including `-1000` and `0`. These values were flagged for further review because they may represent invalid or missing salary entries.
+
+**Validation Performed:**
+
+- Used `COUNTIF` to identify and count non-positive salary values.
+- Identified **80 records** containing non-positive values:
+  - `-1000`: 44 records
+  - `0`: 36 records
+- Used `COUNTIFS` to analyse these records by Employment Status:
+  - Active employees: 67 records
+  - Exited employees: 13 records
+- Applied conditional formatting to highlight negative values in red and zero values in yellow.
+
+**Data Cleaning Approach:**
+
+- Retained the original Basic Salary column for reference.
+- Flagged non-positive values for review rather than replacing them immediately.
+- Planned to create a separate cleaned salary column if imputation is required.
+- Considered using the median salary grouped by Department and Job Level, subject to validation of the affected records.
+
+**Note:** Non-positive values were flagged during validation. They should not be treated as missing values or replaced without confirming their meaning.
 
 ### 2.5 Data Filtering and Sorting
 - Select the dataset and navigate to **Data → Filter** to enable column filters.
