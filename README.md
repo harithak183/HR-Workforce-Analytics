@@ -166,7 +166,222 @@ During data validation, the Basic Salary column was found to contain non-positiv
 - Use filters and sorting to explore employee information and identify relevant patterns.
 
 
-## Dashboard Visuals
+## Power BI Dashboard – HR Analytics
+
+### 1. Project Overview
+
+The HR Analytics Power BI dashboard provides an interactive analysis of workforce data to understand employee distribution, departmental performance, compensation patterns, workforce diversity, and employee attrition.
+
+The dashboard transforms raw employee data into meaningful insights to support HR teams and business stakeholders in understanding workforce trends and identifying areas requiring further investigation.
+
+### 2. Dashboard Pages and Analysis
+
+#### Page 1: Workforce Overview
+
+Provides a high-level summary of the organization's workforce.
+
+**Key Performance Indicators (KPIs):**
+- Total Employees
+- Active Employees
+- Employees Exited
+- Average Basic Salary
+
+**Visualizations:**
+- Employee Distribution by Department – Clustered Bar Chart.
+- Gender Distribution – Donut Chart.
+- Hiring and Exit Trends – Line Chart.
+- Employee Distribution by Age Group – Column Chart.
+
+**Business Purpose:** Provides an overview of workforce strength, employee composition, and hiring and exit patterns.
+
+#### Page 2: Department Analysis
+
+Evaluates employee distribution, attrition, and compensation across departments.
+
+**Key Performance Indicators:**
+- Highest Attrition Department
+- Lowest Attrition Department
+- Average Department Attrition Rate
+- Highest Average Compensation Department
+
+**Visualizations:**
+- Attrition Rate by Department – Clustered Bar Chart.
+- Active vs. Exited Employees by Department – Clustered Column Chart.
+- Employee Distribution by Job Level – Treemap.
+- Department Attrition – Decomposition Tree.
+
+**Business Purpose:** Helps identify departments requiring further investigation into employee turnover, workforce distribution, and compensation.
+
+#### Page 3: Salary & Compensation Analysis
+
+Examines compensation patterns across salary bands, experience groups, education levels, and job levels.
+
+**Key Performance Indicators:**
+- Highest Compensation
+- Average Compensation
+- Median Compensation
+
+**Visualizations:**
+- Employee Distribution by Salary Band – Donut Chart.
+- Average Compensation by Experience – Line Chart.
+- Average Compensation by Education – Clustered Bar Chart.
+- Employee Count by Salary Band and Experience Group – Matrix.
+- Average Compensation by Job Level – Clustered Column Chart.
+
+**Business Purpose:** Supports compensation analysis by identifying salary distribution patterns and differences across employee categories.
+
+#### Page 4: Diversity & Workforce Distribution
+
+Explores workforce diversity and employee distribution across gender, education, departments, and geographical locations.
+
+**Visualizations:**
+- Employee Distribution by Office Location – Map.
+- Employee Distribution by Country – Filled Map.
+- Employee Distribution by Gender – Donut Chart.
+- Employee Distribution by Education – Clustered Bar Chart.
+- Employee Distribution by Department – Treemap.
+- Gender Diversity by Department – 100% Stacked Column Chart.
+
+**Business Purpose:** Helps understand workforce composition, geographical distribution, and gender representation across the organization.
+
+#### Page 5: Attrition Analysis
+
+Focuses on employee exits and identifies patterns across demographic, compensation, and organizational dimensions.
+
+**Visualizations:**
+- Attrition by Age Group – Line and Clustered Column Chart.
+- Attrition Rate by Salary Band – Clustered Column Chart.
+- Attrition by Gender – Donut Chart.
+- Employee Exit Reasons – Clustered Bar Chart.
+- Attrition Rate by Department – Line Chart.
+- Monthly Employee Exit Trend – Area Chart.
+
+**Business Purpose:** Helps HR stakeholders understand employee turnover patterns, identify areas requiring attention, and examine reported reasons for employee exits.
+
+#### Page 6: Attrition Drivers & Key Insights
+
+Provides deeper analytical exploration of employee attrition using Power BI's advanced analytical visuals.
+
+**Advanced Analytics Visualizations:**
+
+- **Key Influencers:** Identifies workforce attributes associated with employees exiting the organization. The analysis considers department, age group, gender, salary band, experience group, education, job level, and office location.
+
+- **Decomposition Tree:** Enables interactive drill-down analysis of department attrition across different workforce dimensions to explore variations and identify areas for further investigation.
+
+**Business Purpose:** Supports deeper investigation of employee attrition patterns and helps HR stakeholders identify potential areas for retention-focused analysis.
+
+### 3. Data Visualization Using Power BI
+
+Developed an interactive, multi-page HR Analytics report using Microsoft Power BI to present workforce data through meaningful visualizations and analytical insights.
+
+The dashboard development focused on the following requirements:
+
+**A. Multiple Visualizations to Communicate Insights Clearly**
+
+- Created multiple visualizations across six report pages to analyze different aspects of workforce data.
+- Used KPI cards to highlight important workforce metrics.
+- Presented employee distribution, compensation, hiring trends, and attrition patterns through appropriate visual formats.
+
+**B. Appropriate Selection of Charts**
+
+Selected visualization types based on the analytical purpose of each metric:
+
+- Bar and Column Charts – Compare employee counts, attrition rates, and compensation across categories.
+- Line Charts – Examine hiring, exit, and compensation patterns across ordered categories or time periods.
+- Donut Charts – Display proportional workforce and employee exit distributions.
+- Area Charts – Illustrate monthly employee exit patterns.
+- Maps – Visualize employee distribution across office locations and countries.
+- Treemap – Represent employee distribution across departments and job levels.
+- Matrix – Compare employee counts across salary bands and experience groups.
+- KPI Cards – Highlight key workforce performance indicators.
+- Key Influencers and Decomposition Tree – Support advanced exploratory analysis.
+
+**C. Clear and Interactive Dashboard Layout**
+
+- Designed a structured, multi-page dashboard with dedicated pages for different HR analytical areas.
+- Implemented interactive slicers and filters to explore data by department, office location, gender, country, and exit date, as applicable.
+- Enabled cross-filtering between compatible visualizations.
+- Used drill-down and decomposition capabilities to explore data at different levels of detail.
+- Added tooltips to display supporting metrics and additional information.
+- Maintained a consistent layout and colour theme across report pages.
+
+**D. Proper Titles, Labels, and Legends**
+
+- Added descriptive titles to communicate the purpose of each visualization.
+- Configured axis titles, data labels, and legends to improve readability.
+- Applied consistent number and percentage formatting to KPIs and analytical measures.
+- Used a consistent colour palette to distinguish categories and improve visual interpretation.
+- Arranged report elements to maintain clarity and avoid unnecessary visual clutter.
+
+### 4. Key DAX Measures
+
+Created DAX measures to calculate workforce KPIs and support dashboard visualizations.
+
+| Measure | Purpose |
+|---|---|
+| Total Employees | Calculates the total employee count. |
+| Active Employees | Calculates the number of active employees. |
+| Employees Exited | Calculates the number of employees who exited. |
+| Attrition Rate | Calculates the percentage of employees who exited. |
+| Average Compensation | Calculates average employee compensation. |
+
+**Example DAX calculations:**
+
+```dax
+Total Employees =
+COUNTROWS('Data Cleaning')
+
+Active Employees =
+CALCULATE(
+    COUNTROWS('Data Cleaning'),
+    'Data Cleaning'[Employment Status] = "Active"
+)
+
+Employees Exited =
+CALCULATE(
+    COUNTROWS('Data Cleaning'),
+    'Data Cleaning'[Employment Status] = "Exited"
+)
+
+Attrition Rate =
+DIVIDE(
+    [Employees Exited],
+    [Total Employees],
+    0
+)
+
+Average Compensation =
+AVERAGE('Data Cleaning'[Total Compensation])
+```
+
+### 5. Key Business Findings
+
+The analysis provides insights into the following areas:
+
+- Total workforce consists of 50,000 employee records.
+- 40,638 employees are active, while 9,362 employees have exited.
+- Overall attrition rate is approximately 18.7%.
+- Customer Support has the highest department-level attrition rate at approximately 20.8%.
+- Product has the lowest department-level attrition rate at approximately 17.2%.
+- Salary band analysis highlights differences in attrition rates across compensation categories.
+- Exit reason analysis identifies frequently reported reasons for employee departures.
+- Workforce distribution analysis highlights differences across departments, education levels, genders, and geographical locations.
+
+*Note: These findings describe patterns in the dataset. Key Influencers and Decomposition Tree support exploratory analysis and do not establish causal relationships.*
+
+### 6. Tools and Technologies
+
+- **Microsoft Power BI Desktop:** Dashboard development, data visualization, and analytical reporting.
+- **Power Query:** Data transformation and preparation.
+- **DAX:** KPI calculations and analytical measures.
+- **Microsoft Excel:** Initial data cleaning and preprocessing.
+- **Data Modeling:** Organizing and preparing employee data for reporting and analysis.
+
+### 7. Project Outcome
+
+Developed a multi-page interactive HR Analytics dashboard that transforms employee data into meaningful business insights. The project demonstrates practical skills in data preparation, data modeling, DAX calculations, KPI development, appropriate chart selection, interactive report design, and exploratory data analysis using Microsoft Power BI.
+
+
 
 
  
