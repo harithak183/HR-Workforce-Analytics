@@ -416,5 +416,6 @@ The following screenshots showcase the interactive HR Analytics Power BI dashboa
 <img width="434" height="244" alt="attrition" src="https://github.com/user-attachments/assets/423149a6-882f-4e1b-86b2-89c85de356b5" />
 
 6. Attrition Drivers & Key Insights
-<img width="505" height="284" alt="key insights" src="https://github.com/user-attachments/assets/9fb683db-4337-4cb2-bcc9-d96b9200abfe" />
+<img width="433" height="247" alt="key insights" src="https://github.com/user-attachments/assets/5a798936-1d98-41ca-931d-80b1e495717a" />
+
 
