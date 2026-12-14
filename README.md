@@ -134,10 +134,14 @@ Used Home → Find & Replace to correct other inconsistent text entries, whereve
 | Above 2.5 to 3.5 | Moderate |
 | 2.5 or below | Low |
 
-### **Basic Salary Data Cleaning**
+**Basic Salary Data Cleaning**
 
-**Issue Identified:**\
-During data validation, the Basic Salary column was found to contain non-positive values, including `-1000` and `0`. These values were flagged for further review because they may represent invalid or missing salary entries.
+- Retained the original Basic Salary column to preserve the source data.
+- Identified 80 records containing invalid non-positive salary values (negative values and zero).
+- Created a separate Cleaned Basic Salary column for data correction.
+- Applied an appropriate imputation method using Department and Job Level median salary values to handle invalid records.
+- Preserved the original salary values for comparison and validation.
+- Used the cleaned salary field for relevant salary analysis and reporting.
 
 **Validation Performed:**
 
@@ -391,7 +395,7 @@ The six-page Power BI report enables users to interactively explore workforce me
 
 Overall, this project strengthened practical skills in data analysis, data visualization, analytical thinking, and business reporting. It also demonstrated how data-driven insights can support HR teams in understanding workforce trends and making informed decisions.
 
-## 9.Dashboard Preview
+## 9. Dashboard Preview
 The following screenshots showcase the interactive HR Analytics Power BI dashboard and its six analytical pages.
 
 1. Workforce Overview
@@ -401,7 +405,7 @@ The following screenshots showcase the interactive HR Analytics Power BI dashboa
 <img width="432" height="240" alt="department" src="https://github.com/user-attachments/assets/24426698-039b-4c3a-849a-1f01d806240e" />
 
 
-3. Salary & Compensation Analysis
+3. Salary Analysis
 <img width="431" height="244" alt="salary" src="https://github.com/user-attachments/assets/2336623d-cd0e-4345-8a8c-5203affa98e2" />
 
 4. Diversity & Workforce Distribution
