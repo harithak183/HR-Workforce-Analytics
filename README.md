@@ -410,10 +410,12 @@ The following screenshots showcase the interactive HR Analytics Power BI dashboa
 <img width="431" height="244" alt="salary" src="https://github.com/user-attachments/assets/2336623d-cd0e-4345-8a8c-5203affa98e2" />
 
 4. Diversity & Workforce Distribution
-<img width="434" height="245" alt="diversity workforce" src="https://github.com/user-attachments/assets/5fcd19c8-1336-4d30-9caa-d48a1fb07990" />
+<img width="438" height="245" alt="diversity workforce" src="https://github.com/user-attachments/assets/e3f6c8ab-57bd-4621-8410-8bed123622d8" />
+
 
 5. Attrition Analysis
-<img width="434" height="244" alt="attrition" src="https://github.com/user-attachments/assets/423149a6-882f-4e1b-86b2-89c85de356b5" />
+<img width="432" height="242" alt="attrition" src="https://github.com/user-attachments/assets/a5769d54-7340-4e05-93ab-4ed8fd11526b" />
+
 
 6. Attrition Drivers & Key Insights
 <img width="433" height="247" alt="key insights" src="https://github.com/user-attachments/assets/5a798936-1d98-41ca-931d-80b1e495717a" />
