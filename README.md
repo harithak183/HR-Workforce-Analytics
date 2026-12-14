@@ -381,7 +381,16 @@ The analysis provides insights into the following areas:
 
 Developed a multi-page interactive HR Analytics dashboard that transforms employee data into meaningful business insights. The project demonstrates practical skills in data preparation, data modeling, DAX calculations, KPI development, appropriate chart selection, interactive report design, and exploratory data analysis using Microsoft Power BI.
 
+## 8. Conclusion
 
+This HR Analytics project provided an opportunity to transform raw employee data into meaningful business insights using Microsoft Excel and Power BI.
 
+Through data cleaning, preprocessing, data modeling, DAX calculations, and interactive dashboard development, the project explored key aspects of workforce analytics, including employee distribution, departmental performance, compensation, diversity, hiring trends, and attrition.
+
+The six-page Power BI report enables users to interactively explore workforce metrics, identify attrition patterns, compare employee demographics, and investigate factors associated with employee exits using advanced analytical features such as Key Influencers and Decomposition Tree.
+
+Overall, this project strengthened practical skills in data analysis, data visualization, analytical thinking, and business reporting. It also demonstrated how data-driven insights can support HR teams in understanding workforce trends and making informed decisions.
+
+## 9.Dashboard Visuals
 
  
