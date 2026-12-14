@@ -399,7 +399,8 @@ Overall, this project strengthened practical skills in data analysis, data visua
 The following screenshots showcase the interactive HR Analytics Power BI dashboard and its six analytical pages.
 
 1. Workforce Overview
-<img width="431" height="244" alt="overview" src="https://github.com/user-attachments/assets/1e79c983-bc96-4ac3-b9d9-a456c9caaee1" />
+<img width="433" height="242" alt="image" src="https://github.com/user-attachments/assets/57cd300f-130e-4f28-bdeb-e04212845454" />
+
 
 2. Department Analysis
 <img width="432" height="240" alt="department" src="https://github.com/user-attachments/assets/24426698-039b-4c3a-849a-1f01d806240e" />
