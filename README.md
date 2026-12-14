@@ -134,34 +134,39 @@ Used Home → Find & Replace to correct other inconsistent text entries, whereve
 | Above 2.5 to 3.5 | Moderate |
 | 2.5 or below | Low |
 
-**Basic Salary Data Cleaning**
+## Basic Salary Data Cleaning
 
-- Retained the original Basic Salary column to preserve the source data.
-- Identified 80 records containing invalid non-positive salary values (negative values and zero).
-- Created a separate Cleaned Basic Salary column for data correction.
-- Applied an appropriate imputation method using Department and Job Level median salary values to handle invalid records.
-- Preserved the original salary values for comparison and validation.
-- Used the cleaned salary field for relevant salary analysis and reporting.
+Retained the original Basic Salary column to preserve the source data.
 
-**Validation Performed:**
+Identified 80 records containing invalid non-positive salary values (negative values and zero).
 
-- Used `COUNTIF` to identify and count non-positive salary values.
-- Identified **80 records** containing non-positive values:
-  - `-1000`: 44 records
-  - `0`: 36 records
-- Used `COUNTIFS` to analyse these records by Employment Status:
-  - Active employees: 67 records
-  - Exited employees: 13 records
-- Applied conditional formatting to highlight negative values in red and zero values in yellow.
+Created a separate Cleaned Basic Salary column for data correction.
 
-**Data Cleaning Approach:**
+Used Department and Job Level median salary values as the imputation approach for invalid records.
 
-- Retained the original Basic Salary column for reference.
-- Flagged non-positive values for review rather than replacing them immediately.
-- Planned to create a separate cleaned salary column if imputation is required.
-- Considered using the median salary grouped by Department and Job Level, subject to validation of the affected records.
+Preserved the original salary values for comparison and validation.
 
-**Note:** Non-positive values were flagged during validation. They should not be treated as missing values or replaced without confirming their meaning.
+Used the cleaned salary field for relevant salary analysis and reporting in Power BI.
+
+Validation Performed:
+
+Used COUNTIF to identify and count non-positive salary values.
+
+Identified 80 records containing non-positive values:
+
+-1000: 44 records
+
+0: 36 records
+
+Used COUNTIFS to analyse these records by Employment Status:
+
+Active employees: 67 records
+
+Exited employees: 13 records
+
+Applied conditional formatting to highlight negative values in red and zero values in yellow.
+
+Note: The original Basic Salary column was retained. The separate Cleaned Basic Salary column was used for salary-related analysis to preserve the original source values.
 
 ### 2.5 Data Filtering and Sorting
 - Select the dataset and navigate to **Data → Filter** to enable column filters.
@@ -268,10 +273,11 @@ Provides deeper analytical exploration of employee attrition using Power BI's ad
 
 **Advanced Analytics Visualizations:**
 
-- **Key Influencers:** Identifies workforce attributes associated with employees exiting the organization. The analysis considers department, age group, gender, salary band, experience group, education, job level, and office location.
+Key Influencers: Identifies workforce attributes associated with employees exiting the organization. The analysis considers department, age group, gender, salary band, experience group, education, job level, and office location. The visual is configured to analyse Employment Status = Exited.
 
-- **Decomposition Tree:** Enables interactive drill-down analysis of department attrition across different workforce dimensions to explore variations and identify areas for further investigation.
+Top Segments: Identifies employee segments with different proportions of exited employees, supporting further exploration of workforce groups with higher attrition rates.
 
+Decomposition Tree: Enables interactive drill-down analysis of department attrition across different workforce dimensions to explore variations and identify areas for further investigation.
 **Business Purpose:** Supports deeper investigation of employee attrition patterns and helps HR stakeholders identify potential areas for retention-focused analysis.
 
 ### 3. Data Visualization Using Power BI
@@ -373,7 +379,63 @@ The analysis provides insights into the following areas:
 
 *Note: These findings describe patterns in the dataset. Key Influencers and Decomposition Tree support exploratory analysis and do not establish causal relationships.*
 
-### 6. Tools and Technologies
+### 6. Advanced Attrition Insights
+
+6.1 Key Influencers – Employee Attrition Analysis
+
+The Key Influencers visual was used to identify employee attributes associated with an Exited employment status.
+
+The analysis highlighted the following factors:
+
+Salary Band 1 (<50K): Employees in this salary band were 2.19 times more likely to have an Exited status.
+
+Salary Band 2 (50–80K): Employees in this band were 1.40 times more likely to have an Exited status.
+
+Customer Support: Employees in this department were 1.13 times more likely to have an Exited status.
+
+Operations: Employees in this department were 1.11 times more likely to have an Exited status.
+
+Office Location – Mumbai: Employees at this location were 1.07 times more likely to have an Exited status.
+
+Education – Master's: Employees with a Master's qualification were 1.07 times more likely to have an Exited status.
+
+Gender – Male: Male employees were 1.05 times more likely to have an Exited status.
+
+Key Observation: Salary Band 1 emerged as the strongest influencer, followed by Salary Band 2. Salary bands showed stronger associations with employee exits than the other displayed attributes.
+
+6.2 Top Segments – Employee Attrition Analysis
+
+The Top Segments analysis identified two employee segments based on their likelihood of having an Exited employment status.
+
+Segment
+
+Attrition Rate
+
+Population Count
+
+Segment 1
+
+25.7%
+
+2,837
+
+Segment 2
+
+18.7%
+
+3,495
+
+Key Observations:
+
+Segment 1: Recorded an attrition rate of 25.7%, which is 7.1 percentage points higher than the overall workforce attrition rate of 18.6%.
+
+Segment 2: Recorded an attrition rate of 18.7%, approximately matching the overall workforce average.
+
+Segment 1 represents a workforce segment with a higher attrition rate and may require further investigation to understand the employee characteristics associated with this pattern.
+
+Note: Key Influencers and Top Segments identify statistical associations and exploratory patterns, not proven causes of employee attrition. The characteristics defining each segment should be examined further before drawing conclusions.
+
+### 7. Tools and Technologies
 
 - **Microsoft Power BI Desktop:** Dashboard development, data visualization, and analytical reporting.
 - **Power Query:** Data transformation and preparation.
