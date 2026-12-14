@@ -406,7 +406,7 @@ The following screenshots showcase the interactive HR Analytics Power BI dashboa
 <img width="432" height="240" alt="department" src="https://github.com/user-attachments/assets/24426698-039b-4c3a-849a-1f01d806240e" />
 
 
-3. Salary Analysis
+3. Salary and Compensation Analysis
 <img width="431" height="244" alt="salary" src="https://github.com/user-attachments/assets/2336623d-cd0e-4345-8a8c-5203affa98e2" />
 
 4. Diversity & Workforce Distribution
