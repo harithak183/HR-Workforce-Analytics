@@ -392,5 +392,16 @@ The six-page Power BI report enables users to interactively explore workforce me
 Overall, this project strengthened practical skills in data analysis, data visualization, analytical thinking, and business reporting. It also demonstrated how data-driven insights can support HR teams in understanding workforce trends and making informed decisions.
 
 ## 9.Dashboard Visuals
-
- 
+The following screenshots showcase the interactive HR Analytics Power BI dashboard and its six analytical pages.
+1. Workforce Overview
+Images/overview.png
+ 2. Department Analysis
+Images/department.png
+3. Salary & Compensation Analysis
+    Images/salary.png
+4. Diversity & Workforce Distribution
+    Images/diversity&workforce.png
+5. Attrition Analysis
+   Images/attrition.png 
+6. Attrition Drivers & Key Insights
+   Images/key insights.png
