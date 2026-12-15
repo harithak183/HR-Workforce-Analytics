@@ -499,7 +499,7 @@ Segment 2
 
 Key Observations:
 
-Segment 1: Recorded an attrition rate of 25.7%, which is 7.1 percentage points higher than the overall workforce attrition rate of 18.7%.
+Segment 1: Recorded an attrition rate of 25.7%, which is 7.0 percentage points higher than the overall workforce attrition rate of 18.7%.
 
 Segment 2: Recorded an attrition rate of 18.7%, approximately matching the overall workforce average.
 
