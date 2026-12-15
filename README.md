@@ -430,29 +430,31 @@ The analysis provides insights into the following areas:
 
 ### 6.1 Advanced Attrition Insights
 
-6.2 Key Influencers – Employee Attrition Analysis
+6.1.1 Key Influencers – Employee Attrition Analysis
 
 The Key Influencers visual was used to identify employee attributes associated with an Exited employment status.
 
 The analysis highlighted the following factors:
 
-Salary Band 1 (<50K): Employees in this salary band were 2.19 times more likely to have an Exited status.
+Salary Band 1 (<50K): Employees in this salary band were associated with a 2.19x higher likelihood of having an Exited employment status compared with the visual's baseline.
 
-Salary Band 2 (50–80K): Employees in this band were 1.40 times more likely to have an Exited status.
+Salary Band 2 (50–80K): Employees in this salary band were associated with a 1.40x higher likelihood of having an Exited employment status.
 
-Customer Support: Employees in this department were 1.13 times more likely to have an Exited status.
+Customer Support: Employees in this department were associated with a 1.13x higher likelihood of having an Exited employment status.
 
-Operations: Employees in this department were 1.11 times more likely to have an Exited status.
+Operations: Employees in this department were associated with a 1.11x higher likelihood of having an Exited employment status.
 
-Office Location – Mumbai: Employees at this location were 1.07 times more likely to have an Exited status.
+Office Location – Mumbai: Employees at this location were associated with a 1.07x higher likelihood of having an Exited employment status.
 
-Education – Master's: Employees with a Master's qualification were 1.07 times more likely to have an Exited status.
+Education – Master's: Employees with a Master's qualification were associated with a 1.07x higher likelihood of having an Exited employment status.
 
-Gender – Male: Male employees were 1.05 times more likely to have an Exited status.
+Gender – Male: Male employees were associated with a 1.05x higher likelihood of having an Exited employment status.
 
 Key Observation: Salary Band 1 emerged as the strongest influencer, followed by Salary Band 2. Salary bands showed stronger associations with employee exits than the other displayed attributes.
 
-6.3 Top Segments – Employee Attrition Analysis
+Note: These findings represent statistical associations identified by Power BI's Key Influencers visual. They do not establish causal relationships or prove that these factors directly cause employee attrition.
+
+6.1.2 Top Segments – Employee Attrition Analysis
 
 The Top Segments analysis identified two employee segments based on their likelihood of having an Exited employment status.
 
@@ -476,7 +478,7 @@ Segment 2
 
 Key Observations:
 
-Segment 1: Recorded an attrition rate of 25.7%, which is 7.1 percentage points higher than the overall workforce attrition rate of 18.6%.
+Segment 1: Recorded an attrition rate of 25.7%, which is 7.1 percentage points higher than the overall workforce attrition rate of 18.7%.
 
 Segment 2: Recorded an attrition rate of 18.7%, approximately matching the overall workforce average.
 
@@ -513,6 +515,7 @@ Developed a multi-page interactive HR Analytics dashboard that transforms employ
 - The findings represent patterns within the dataset and may not reflect actual workforce conditions in an organization.
 - Key Influencers and Decomposition Tree visuals help identify associations and patterns but do not establish cause-and-effect relationships.
 - The accuracy of the analysis depends on the quality and completeness of the source data.
+  
 ## 8. Conclusion
 
 This HR Analytics project provided an opportunity to transform raw employee data into meaningful business insights using Microsoft Excel and Power BI.
