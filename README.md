@@ -68,10 +68,12 @@ The following activities are carried out using Microsoft Excel.
 
 ### 2.3 Data Standardization
 Inspected columns for inconsistent text entries, date formats, and numerical formats.
-Standardized First Name and Last Name columns using the Excel PROPER() and TRIM() functions to ensure consistent capitalization and remove unnecessary leading or trailing spaces.
-Applied the following formula to the First Name and Last Name columns:
+Standardized First Name and Last Name columns using Excel's PROPER() and TRIM() functions to ensure consistent capitalization and remove unnecessary leading or trailing spaces.Applied the following formulas separately:
+First Name (Column B):
 =PROPER(TRIM(B2))
-Filled the formula down to apply the standardization across all employee records.
+Last Name (Column C):
+=PROPER(TRIM(C2))
+Filled both formulas down to apply the standardization across all employee records.
 Copied the cleaned results and used Paste Special → Values to replace the original values.
 Used Home → Find & Replace to correct other inconsistent text entries, wherever required.
 
