@@ -361,7 +361,7 @@ Created DAX measures to calculate workforce KPIs and support dashboard visualiza
 |---|---|
 | Total Employees | Calculates the total employee count. |
 | Active Employees | Calculates the number of active employees. |
-| Employees Exited | Calculates the number of employees who exited. |
+| Exited Employees | Calculates the number of employees who exited. |
 | Attrition Rate | Calculates the percentage of employees who exited. |
 | Average Compensation | Calculates average employee compensation. |
 | Average Basic Salary | Calculates the average basic salary of employees using the cleaned basic salary column. |
