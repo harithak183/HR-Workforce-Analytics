@@ -412,6 +412,10 @@ Average Basic Salary =
 AVERAGE('Data Cleaning'[Cleaned Basic Salary])
 
 Average Department Attrition Rate = AVERAGEX(VALUES('Data Cleaning'[Department]),[Department Attrition Rate])
+
+Highest Compensation Department = VAR DeptTable =TOPN( 1,VALUES('Data Cleaning'[Department]),[Average Compensation],DESC)
+RETURN
+CONCATENATEX(DeptTable,'Data Cleaning'[Department],", ")
 ```
 
 ### 4.5. Key Business Findings
