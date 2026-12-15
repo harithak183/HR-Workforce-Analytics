@@ -155,39 +155,29 @@ Used Home → Find & Replace to correct other inconsistent text entries, whereve
 | Above 2.5 to 3.5 | Moderate |
 | 2.5 or below | Low |
 
-## Basic Salary Data Cleaning
+## ## Basic Salary Data Cleaning
 
-Retained the original Basic Salary column to preserve the source data.
+- Retained the original `Basic Salary` column to preserve the source data.
+- Identified 80 records containing non-positive salary values: 44 negative values (-1000) and 36 zero values.
+- Analysed the invalid records by Employment Status: 67 Active employees and 13 Exited employees.
+- Created a separate `Cleaned Basic Salary` column for data correction.
+- Used Department and Job Level median salary values as the imputation approach for invalid records.
+- Standardized salary values into a numeric format while retaining comma separators through number formatting.
+- Preserved the original salary column for comparison and validation.
+- Used `Cleaned Basic Salary` for salary analysis and Power BI visualizations.
 
-Identified 80 records containing invalid non-positive salary values (negative values and zero).
+**Final Validation Results:**
 
-Created a separate Cleaned Basic Salary column for data correction.
+The cleaned salary column was validated using Excel formulas:
 
-Used Department and Job Level median salary values as the imputation approach for invalid records.
+| Validation | Result |
+|---|---:|
+| Total numeric salary records | 50,000 |
+| Blank values | 0 |
+| Zero or negative values | 0 |
+| Formula errors | 0 |
 
-Preserved the original salary values for comparison and validation.
-
-Used the cleaned salary field for relevant salary analysis and reporting in Power BI.
-
-Validation Performed:
-
-Used COUNTIF to identify and count non-positive salary values.
-
-Identified 80 records containing non-positive values:
-
--1000: 44 records
-
-0: 36 records
-
-Used COUNTIFS to analyse these records by Employment Status:
-
-Active employees: 67 records
-
-Exited employees: 13 records
-
-Applied conditional formatting to highlight negative values in red and zero values in yellow.
-
-Note: The original Basic Salary column was retained. The separate Cleaned Basic Salary column was used for salary-related analysis to preserve the original source values.
+The validation confirmed that all 50,000 salary records in the `Cleaned Basic Salary` column were numeric and contained no blank, zero, negative, or formula-error values.
 
 ### 2.5 Data Filtering and Sorting
 - Select the dataset and navigate to **Data → Filter** to enable column filters.
