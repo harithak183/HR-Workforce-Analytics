@@ -409,9 +409,9 @@ The analysis provides insights into the following areas:
 
 *Note: These findings describe patterns in the dataset. Key Influencers and Decomposition Tree support exploratory analysis and do not establish causal relationships.*
 
-### 6. Advanced Attrition Insights
+### 6.1 Advanced Attrition Insights
 
-6.1 Key Influencers – Employee Attrition Analysis
+6.2 Key Influencers – Employee Attrition Analysis
 
 The Key Influencers visual was used to identify employee attributes associated with an Exited employment status.
 
@@ -433,7 +433,7 @@ Gender – Male: Male employees were 1.05 times more likely to have an Exited st
 
 Key Observation: Salary Band 1 emerged as the strongest influencer, followed by Salary Band 2. Salary bands showed stronger associations with employee exits than the other displayed attributes.
 
-6.2 Top Segments – Employee Attrition Analysis
+6.3 Top Segments – Employee Attrition Analysis
 
 The Top Segments analysis identified two employee segments based on their likelihood of having an Exited employment status.
 
@@ -465,7 +465,7 @@ Segment 1 represents a workforce segment with a higher attrition rate and may re
 
 Note: Key Influencers and Top Segments identify statistical associations and exploratory patterns, not proven causes of employee attrition. The characteristics defining each segment should be examined further before drawing conclusions.
 
-## How to Explore This Project
+## 7.How to Explore This Project
 
 To get the most out of this project, readers can explore the repository resources in the following order:
 
@@ -475,7 +475,7 @@ To get the most out of this project, readers can explore the repository resource
 4. **DAX Measures:** Refer to the documented formulas to understand the calculations used in the dashboard.
 5. **Dashboard Screenshots:** View the report previews to get an overview of the final dashboard without opening Power BI Desktop.
 
-### 7. Tools and Technologies
+### 8. Tools and Technologies
 
 - **Microsoft Power BI Desktop:** Dashboard development, data visualization, and analytical reporting.
 - **Power Query:** Data transformation and preparation.
@@ -483,7 +483,7 @@ To get the most out of this project, readers can explore the repository resource
 - **Microsoft Excel:** Initial data cleaning and preprocessing.
 - **Data Modeling:** Organizing and preparing employee data for reporting and analysis.
 
-### 7. Project Outcome
+### 9. Project Outcome
 
 Developed a multi-page interactive HR Analytics dashboard that transforms employee data into meaningful business insights. The project demonstrates practical skills in data preparation, data modeling, DAX calculations, KPI development, appropriate chart selection, interactive report design, and exploratory data analysis using Microsoft Power BI.
 
