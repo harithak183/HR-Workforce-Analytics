@@ -13,6 +13,26 @@ The project uses an HR Employee Dataset containing employee-related information 
 - **Format:** Excel (.xlsx)
 - **Dataset Type:** Synthetic HR data
 
+**Prerequisites:**
+- Basic understanding of Microsoft Excel.
+- Basic familiarity with Power BI is helpful.
+- Microsoft Power BI Desktop to open and interact with the .pbix file, if included in the repository.
+
+
+## Project Learning Objectives
+
+This project is designed to demonstrate the practical application of Microsoft Excel and Power BI in HR analytics. Through this project, beginners and students can learn:
+
+- How to select and understand a dataset for business analysis.
+- How to clean and preprocess raw data using Microsoft Excel.
+- How to handle duplicate records, missing values and inconsistent data.
+- How to create calculated and derived columns for analysis.
+- How to prepare and transform data for Power BI reporting.
+- How to create DAX measures to calculate key HR metrics.
+- How to design interactive dashboards using appropriate visualizations and slicers.
+- How to analyze workforce distribution, compensation and employee attrition.
+- How to interpret analytical findings and communicate meaningful business insights.
+
 ### Reason for Selection
 The dataset was selected because of its relevance to workforce analytics and its suitability for practising data preprocessing, cleaning, transformation and visualization. The repository documentation reports duplicate records and missing values, providing opportunities to practise data-quality assessment and handling.
 
@@ -174,6 +194,17 @@ Note: The original Basic Salary column was retained. The separate Cleaned Basic 
 - Apply sorting options such as **Sort A to Z**, **Sort Z to A**, **Smallest to Largest** or **Oldest to Newest**, depending on the column type.
 - Use filters and sorting to explore employee information and identify relevant patterns.
 
+## End-to-End Project Workflow
+
+The project follows a structured data analytics process, from raw data preparation to business insight generation.
+
+1. **Dataset Selection:** Selected an HR Employee Dataset containing employee demographics, employment details, compensation and attrition information.
+2. **Data Cleaning:** Identified and handled duplicate records, missing values, inconsistent formats and invalid salary values using Microsoft Excel.
+3. **Data Transformation:** Standardized data, validated records and created derived columns required for HR analysis.
+4. **Data Preparation:** Imported the cleaned dataset into Power BI and prepared it for analysis.
+5. **DAX Development:** Created calculated measures to evaluate workforce metrics, compensation and employee attrition.
+6. **Dashboard Development:** Built interactive Power BI report pages using appropriate charts, slicers and analytical visuals.
+7. **Business Analysis:** Examined workforce trends, compensation patterns and attrition indicators to derive meaningful insights.
 
 ## Power BI Dashboard – HR Analytics
 
@@ -435,6 +466,16 @@ Segment 1 represents a workforce segment with a higher attrition rate and may re
 
 Note: Key Influencers and Top Segments identify statistical associations and exploratory patterns, not proven causes of employee attrition. The characteristics defining each segment should be examined further before drawing conclusions.
 
+## How to Explore This Project
+
+To get the most out of this project, readers can explore the repository resources in the following order:
+
+1. **Project Documentation:** Start with the overview to understand the project objectives, dataset and analytical scope.
+2. **Excel Workbook:** Review the raw and cleaned data to compare the changes made during preprocessing.
+3. **Power BI Dashboard:** Explore the report pages to understand the visual presentation of HR metrics.
+4. **DAX Measures:** Refer to the documented formulas to understand the calculations used in the dashboard.
+5. **Dashboard Screenshots:** View the report previews to get an overview of the final dashboard without opening Power BI Desktop.
+
 ### 7. Tools and Technologies
 
 - **Microsoft Power BI Desktop:** Dashboard development, data visualization, and analytical reporting.
@@ -447,6 +488,13 @@ Note: Key Influencers and Top Segments identify statistical associations and exp
 
 Developed a multi-page interactive HR Analytics dashboard that transforms employee data into meaningful business insights. The project demonstrates practical skills in data preparation, data modeling, DAX calculations, KPI development, appropriate chart selection, interactive report design, and exploratory data analysis using Microsoft Power BI.
 
+
+## Project Limitations
+
+- The analysis is based on the selected synthetic HR dataset and its available fields.
+- The findings represent patterns within the dataset and may not reflect actual workforce conditions in an organization.
+- Key Influencers and Decomposition Tree visuals help identify associations and patterns but do not establish cause-and-effect relationships.
+- The accuracy of the analysis depends on the quality and completeness of the source data.
 ## 8. Conclusion
 
 This HR Analytics project provided an opportunity to transform raw employee data into meaningful business insights using Microsoft Excel and Power BI.
