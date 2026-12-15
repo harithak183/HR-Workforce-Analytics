@@ -293,7 +293,7 @@ Focuses on employee exits and identifies patterns across demographic, compensati
 **Visualizations:**
 - Attrition by Age Group – Line and Clustered Column Chart.
 - Attrition Rate by Salary Band – Clustered Column Chart.
-- Attrition Rate by Gender – Donut Chart.
+- Attrition Rate by Gender – 100% Stacked Bar Chart.
 - Employee Exit Reasons – Clustered Bar Chart.
 - Attrition Rate by Department – Line Chart.
 - Monthly Employee Exit Trend – Area Chart.
@@ -330,6 +330,7 @@ The dashboard development focused on the following requirements:
 Selected visualization types based on the analytical purpose of each metric:
 
 - Bar and Column Charts – Compare employee counts, attrition rates, and compensation across categories.
+- 100% Stacked Bar Charts – Compare the proportion of Active and Exited employees across categories, such as Gender.
 - Line Charts – Examine hiring, exit, and compensation patterns across ordered categories or time periods.
 - Donut Charts – Display proportional workforce and employee exit distributions.
 - Area Charts – Illustrate monthly employee exit patterns.
@@ -563,7 +564,8 @@ The following screenshots showcase the interactive HR Analytics Power BI dashboa
 <img width="438" height="245" alt="diversity workforce" src="https://github.com/user-attachments/assets/e3f6c8ab-57bd-4621-8410-8bed123622d8" />
 
 5. Attrition Analysis
-<img width="432" height="242" alt="attrition" src="https://github.com/user-attachments/assets/a5769d54-7340-4e05-93ab-4ed8fd11526b" />
+<img width="439" height="242" alt="Screenshot 2026-12-16 031409" src="https://github.com/user-attachments/assets/8930e2f6-4f0d-4a8d-ba07-6acc33568df0" />
+
 
 6. Attrition Drivers & Key Insights
 <img width="433" height="247" alt="key insights" src="https://github.com/user-attachments/assets/5a798936-1d98-41ca-931d-80b1e495717a" />
