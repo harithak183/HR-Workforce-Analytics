@@ -207,13 +207,13 @@ The project follows a structured data analytics process, from raw dataset prepar
 
 ## Power BI Dashboard – HR Analytics
 
-### 1. Project Overview
+### 4.1. Project Overview
 
 The HR Analytics Power BI dashboard provides an interactive analysis of workforce data to understand employee distribution, departmental performance, compensation patterns, workforce diversity, and employee attrition.
 
 The dashboard transforms raw employee data into meaningful insights to support HR teams and business stakeholders in understanding workforce trends and identifying areas requiring further investigation.
 
-### 2. Dashboard Pages and Analysis
+### 4.2. Dashboard Pages and Analysis
 
 #### Page 1: Workforce Overview
 
@@ -290,7 +290,7 @@ Focuses on employee exits and identifies patterns across demographic, compensati
 **Visualizations:**
 - Attrition by Age Group – Line and Clustered Column Chart.
 - Attrition Rate by Salary Band – Clustered Column Chart.
-- Attrition by Gender – Donut Chart.
+- Attrition Rate by Gender – Donut Chart.
 - Employee Exit Reasons – Clustered Bar Chart.
 - Attrition Rate by Department – Line Chart.
 - Monthly Employee Exit Trend – Area Chart.
@@ -310,7 +310,7 @@ Top Segments: Identifies employee segments with different proportions of exited 
 Decomposition Tree: Enables interactive drill-down analysis of department attrition across different workforce dimensions to explore variations and identify areas for further investigation.
 **Business Purpose:** Supports deeper investigation of employee attrition patterns and helps HR stakeholders identify potential areas for retention-focused analysis.
 
-### 3. Data Visualization Using Power BI
+### 4.3. Data Visualization Using Power BI
 
 Developed an interactive, multi-page HR Analytics report using Microsoft Power BI to present workforce data through meaningful visualizations and analytical insights.
 
@@ -353,7 +353,7 @@ Selected visualization types based on the analytical purpose of each metric:
 - Used a consistent colour palette to distinguish categories and improve visual interpretation.
 - Arranged report elements to maintain clarity and avoid unnecessary visual clutter.
 
-### 4. Key DAX Measures
+### 4.4 Key DAX Measures
 
 Created DAX measures to calculate workforce KPIs and support dashboard visualizations.
 
@@ -366,12 +366,12 @@ Created DAX measures to calculate workforce KPIs and support dashboard visualiza
 | Average Compensation | Calculates average employee compensation. |
 | Average Basic Salary | Calculates the average basic salary of employees using the cleaned basic salary column. |
 | Highest Compensation | Identifies the highest total compensation among employees. | 
-| Median Compensation| | Calculates the middle value of total compensation when employee compensation values are arranged                           in ascending order. |
-|Department Attrition Rate |	Calculates the attrition rate for each department. |
-|Average Department Attrition Rate |	Calculates the average attrition rate across departments.|
+| Median Compensation| | Calculates the middle value of total compensation when employee compensation values are arranged in ascending order. |
+| Department Attrition Rate |	Calculates the attrition rate for each department. |
+| Average Department Attrition Rate |	Calculates the average attrition rate across departments.|
 | Highest Attrition Department | Identifies the department with the highest attrition rate. |
 | Lowest Attrition Department | Identifies the department with the lowest attrition rate. |
-| Highest Average Compensation |	Identifies the highest average compensation across departments. |
+| Highest Average Compensation | Identifies the highest average compensation across departments. |
 
 **Example DAX calculations:**
 
@@ -413,7 +413,7 @@ AVERAGE('Data Cleaning'[Cleaned Basic Salary])
 Average Department Attrition Rate = AVERAGEX(VALUES('Data Cleaning'[Department]),[Department Attrition Rate])
 ```
 
-### 5. Key Business Findings
+### 4.5. Key Business Findings
 
 The analysis provides insights into the following areas:
 
@@ -428,9 +428,9 @@ The analysis provides insights into the following areas:
 
 *Note: These findings describe patterns in the dataset. Key Influencers and Decomposition Tree support exploratory analysis and do not establish causal relationships.*
 
-### 6.1 Advanced Attrition Insights
+### 4.6 Advanced Attrition Insights
 
-6.1.1 Key Influencers – Employee Attrition Analysis
+4.6.1 Key Influencers – Employee Attrition Analysis
 
 The Key Influencers visual was used to identify employee attributes associated with an Exited employment status.
 
@@ -454,7 +454,7 @@ Key Observation: Salary Band 1 emerged as the strongest influencer, followed by 
 
 Note: These findings represent statistical associations identified by Power BI's Key Influencers visual. They do not establish causal relationships or prove that these factors directly cause employee attrition.
 
-6.1.2 Top Segments – Employee Attrition Analysis
+4.6.2 Top Segments – Employee Attrition Analysis
 
 The Top Segments analysis identified two employee segments based on their likelihood of having an Exited employment status.
 
@@ -486,7 +486,7 @@ Segment 1 represents a workforce segment with a higher attrition rate and may re
 
 Note: Key Influencers and Top Segments identify statistical associations and exploratory patterns, not proven causes of employee attrition. The characteristics defining each segment should be examined further before drawing conclusions.
 
-## 7.How to Explore This Project
+## 5.How to Explore This Project
 
 To get the most out of this project, readers can explore the repository resources in the following order:
 
@@ -496,7 +496,7 @@ To get the most out of this project, readers can explore the repository resource
 4. **DAX Measures:** Refer to the documented formulas to understand the calculations used in the dashboard.
 5. **Dashboard Screenshots:** View the report previews to get an overview of the final dashboard without opening Power BI Desktop.
 
-### 8. Tools and Technologies
+### 6. Tools and Technologies
 
 - **Microsoft Power BI Desktop:** Dashboard development, data visualization, and analytical reporting.
 - **Power Query:** Data transformation and preparation.
@@ -504,19 +504,19 @@ To get the most out of this project, readers can explore the repository resource
 - **Microsoft Excel:** Initial data cleaning and preprocessing.
 - **Data Modeling:** Organizing and preparing employee data for reporting and analysis.
 
-### 9. Project Outcome
+### 7. Project Outcome
 
 Developed a multi-page interactive HR Analytics dashboard that transforms employee data into meaningful business insights. The project demonstrates practical skills in data preparation, data modeling, DAX calculations, KPI development, appropriate chart selection, interactive report design, and exploratory data analysis using Microsoft Power BI.
 
 
-## Project Limitations
+## 8.Project Limitations
 
 - The analysis is based on the selected synthetic HR dataset and its available fields.
 - The findings represent patterns within the dataset and may not reflect actual workforce conditions in an organization.
 - Key Influencers and Decomposition Tree visuals help identify associations and patterns but do not establish cause-and-effect relationships.
 - The accuracy of the analysis depends on the quality and completeness of the source data.
   
-## 8. Conclusion
+## 9. Conclusion
 
 This HR Analytics project provided an opportunity to transform raw employee data into meaningful business insights using Microsoft Excel and Power BI.
 
@@ -526,16 +526,14 @@ The six-page Power BI report enables users to interactively explore workforce me
 
 Overall, this project strengthened practical skills in data analysis, data visualization, analytical thinking, and business reporting. It also demonstrated how data-driven insights can support HR teams in understanding workforce trends and making informed decisions.
 
-## 9. Dashboard Preview
+## 10. Dashboard Preview
 The following screenshots showcase the interactive HR Analytics Power BI dashboard and its six analytical pages.
 
 1. Workforce Overview
 <img width="433" height="242" alt="image" src="https://github.com/user-attachments/assets/57cd300f-130e-4f28-bdeb-e04212845454" />
 
-
 2. Department Analysis
 <img width="432" height="240" alt="department" src="https://github.com/user-attachments/assets/24426698-039b-4c3a-849a-1f01d806240e" />
-
 
 3. Salary and Compensation Analysis
 <img width="431" height="244" alt="salary" src="https://github.com/user-attachments/assets/2336623d-cd0e-4345-8a8c-5203affa98e2" />
@@ -543,10 +541,8 @@ The following screenshots showcase the interactive HR Analytics Power BI dashboa
 4. Diversity & Workforce Distribution
 <img width="438" height="245" alt="diversity workforce" src="https://github.com/user-attachments/assets/e3f6c8ab-57bd-4621-8410-8bed123622d8" />
 
-
 5. Attrition Analysis
 <img width="432" height="242" alt="attrition" src="https://github.com/user-attachments/assets/a5769d54-7340-4e05-93ab-4ed8fd11526b" />
-
 
 6. Attrition Drivers & Key Insights
 <img width="433" height="247" alt="key insights" src="https://github.com/user-attachments/assets/5a798936-1d98-41ca-931d-80b1e495717a" />
