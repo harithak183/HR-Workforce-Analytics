@@ -103,7 +103,7 @@ Used Home → Find & Replace to correct other inconsistent text entries, whereve
 =CONCATENATE(B2," ",C2)
 ```
 
-### Creating Calculated Fields
+###  2.5 Creating Calculated Fields
 
 **a. Age Group Classification**
 
@@ -156,7 +156,7 @@ Used Home → Find & Replace to correct other inconsistent text entries, whereve
 | Above 2.5 to 3.5 | Moderate |
 | 2.5 or below | Low |
 
-###  Basic Salary Data Cleaning
+### 2.6 Basic Salary Data Cleaning
 
 - Retained the original `Basic Salary` column to preserve the source data.
 - Identified 80 records containing non-positive salary values: 44 negative values (-1000) and 36 zero values.
@@ -180,7 +180,7 @@ The cleaned salary column was validated using Excel formulas:
 
 The validation confirmed that all 50,000 salary records in the `Cleaned Basic Salary` column were numeric and contained no blank, zero, negative, or formula-error values.
 
-### 2.5 Data Filtering and Sorting
+### 2.7 Data Filtering and Sorting
 - Select the dataset and navigate to **Data → Filter** to enable column filters.
 - Use the filter dropdowns to display records based on specific conditions.
 - Apply sorting options such as **Sort A to Z**, **Sort Z to A**, **Smallest to Largest** or **Oldest to Newest**, depending on the column type.
