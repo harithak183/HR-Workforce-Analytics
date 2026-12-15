@@ -484,7 +484,7 @@ Segment 1 represents a workforce segment with a higher attrition rate and may re
 
 Note: Key Influencers and Top Segments identify statistical associations and exploratory patterns, not proven causes of employee attrition. The characteristics defining each segment should be examined further before drawing conclusions.
 
-## 5.How to Explore This Project
+## 5. How to Explore This Project
 
 To get the most out of this project, readers can explore the repository resources in the following order:
 
