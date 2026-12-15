@@ -195,15 +195,15 @@ Note: The original Basic Salary column was retained. The separate Cleaned Basic 
 
 ## End-to-End Project Workflow
 
-The project follows a structured data analytics process, from raw data preparation to business insight generation.
+The project follows a structured data analytics process, from raw dataset preparation to business insight generation.
 
-1. **Dataset Selection:** Selected an HR Employee Dataset containing employee demographics, employment details, compensation and attrition information.
-2. **Data Cleaning:** Identified and handled duplicate records, missing values, inconsistent formats and invalid salary values using Microsoft Excel.
-3. **Data Transformation:** Standardized data, validated records and created derived columns required for HR analysis.
-4. **Data Preparation:** Imported the cleaned dataset into Power BI and prepared it for analysis.
-5. **DAX Development:** Created calculated measures to evaluate workforce metrics, compensation and employee attrition.
-6. **Dashboard Development:** Built interactive Power BI report pages using appropriate charts, slicers and analytical visuals.
-7. **Business Analysis:** Examined workforce trends, compensation patterns and attrition indicators to derive meaningful insights.
+1. **Dataset Selection:** Selected an HR Employee Dataset containing employee demographics, employment details, compensation, and attrition-related information.
+2. **Data Cleaning:** Identified and handled duplicate records, missing values, inconsistent data formats, and invalid salary values using Microsoft Excel.
+3. **Data Transformation:** Standardized data, validated records, and created derived columns to support HR analysis.
+4. **Data Preparation:** Imported the cleaned dataset into Power BI and prepared it for reporting and analysis.
+5. **DAX Development:** Created DAX measures to calculate workforce metrics, compensation indicators, and employee attrition.
+6. **Dashboard Development:** Developed interactive Power BI report pages using appropriate visualizations, slicers, and analytical features.
+7. **Business Analysis:** Analyzed workforce trends, compensation patterns, and attrition indicators to identify meaningful business insights.
 
 ## Power BI Dashboard – HR Analytics
 
