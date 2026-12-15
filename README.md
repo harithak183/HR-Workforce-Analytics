@@ -155,7 +155,7 @@ Used Home → Find & Replace to correct other inconsistent text entries, whereve
 | Above 2.5 to 3.5 | Moderate |
 | 2.5 or below | Low |
 
-## ## Basic Salary Data Cleaning
+##  Basic Salary Data Cleaning
 
 - Retained the original `Basic Salary` column to preserve the source data.
 - Identified 80 records containing non-positive salary values: 44 negative values (-1000) and 36 zero values.
