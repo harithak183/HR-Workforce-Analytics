@@ -506,7 +506,7 @@ To get the most out of this project, readers can explore the repository resource
 Developed a multi-page interactive HR Analytics dashboard that transforms employee data into meaningful business insights. The project demonstrates practical skills in data preparation, data modeling, DAX calculations, KPI development, appropriate chart selection, interactive report design, and exploratory data analysis using Microsoft Power BI.
 
 
-## 8.Project Limitations
+## 8. Project Limitations
 
 - The analysis is based on the selected synthetic HR dataset and its available fields.
 - The findings represent patterns within the dataset and may not reflect actual workforce conditions in an organization.
