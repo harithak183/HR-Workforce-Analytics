@@ -372,6 +372,7 @@ Created DAX measures to calculate workforce KPIs and support dashboard visualiza
 | Highest Attrition Department | Identifies the department with the highest attrition rate. |
 | Lowest Attrition Department | Identifies the department with the lowest attrition rate. |
 | Highest Average Compensation | Identifies the highest average compensation across departments. |
+| Highest Compensation Department | Identifies the department with the highest average compensation. |
 
 **Example DAX calculations:**
 
