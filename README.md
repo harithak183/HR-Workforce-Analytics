@@ -57,14 +57,15 @@ The following activities are carried out using Microsoft Excel.
 ### 2.2 Missing Value Handling
 - Used **Home → Find & Select → Go To Special → Blanks** and column filters to identify missing values.
 - Examined missing values in the **Marital Status** column.
-- Calculated the frequency of each category using `COUNTIF()`:
-  - Single: 20,929
-  - Married: 24,789
-  - Divorced: 3,882
-- Identified **Married** as the mode because it had the highest frequency.
-- Replaced the blank cells in the Marital Status column with **Married** using the Excel formula `=IF(E2="","Married",E2)`.
-- Copied the formula results and used **Paste Special → Values** to update the cleaned data.
-- Rechecked the column to verify that the missing values were handled appropriately.
+- Identified 457 blank values in the column.
+- Calculated the frequency of each non-blank category using COUNTIF():
+Single: 20,915
+- Married: 24,750
+Divorced: 3,878
+- Identified Married as the mode because it had the highest frequency.
+- Replaced the 457 blank cells in the Marital Status column with Married using the Excel formula =IF(E2="","Married",E2).
+- Copied the formula results and used Paste Special → Values to update the cleaned data.
+- Rechecked the column using COUNTA() to confirm that all 50,000 records contained values.
 
 ### 2.3 Data Standardization
 Inspected columns for inconsistent text entries, date formats, and numerical formats.
