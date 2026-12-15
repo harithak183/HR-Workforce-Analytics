@@ -371,7 +371,7 @@ Created DAX measures to calculate workforce KPIs and support dashboard visualiza
 | Highest Compensation | Identifies the highest total compensation among employees. | 
 | Median Compensation| | Calculates the middle value of total compensation when employee compensation values are arranged in ascending order. |
 | Department Attrition Rate |	Calculates the attrition rate for each department. |
-| Average Department Attrition Rate |	Calculates the average attrition rate across departments.|
+| Average Department Attrition Rate |	Calculates the average attrition rate across departments. |
 | Highest Attrition Department | Identifies the department with the highest attrition rate. |
 | Lowest Attrition Department | Identifies the department with the lowest attrition rate. |
 | Highest Average Compensation | Identifies the highest average compensation across departments. |
@@ -405,16 +405,29 @@ DIVIDE(
 Average Compensation =
 AVERAGE('Data Cleaning'[Total Compensation])
 
+Average Basic Salary =
+AVERAGE('Data Cleaning'[Cleaned Basic Salary])
+
 Highest Compensation =
 MAX('Data Cleaning'[Total Compensation])
 
 Median Compensation =
 MEDIAN('Data Cleaning'[Total Compensation])
 
-Average Basic Salary =
-AVERAGE('Data Cleaning'[Cleaned Basic Salary])
+Department Attrition Rate = DIVIDE([Exited Employees],[Total Employees],0)
 
 Average Department Attrition Rate = AVERAGEX(VALUES('Data Cleaning'[Department]),[Department Attrition Rate])
+
+Highest Attrition Department = VAR DeptTable =TOPN(1,VALUES('Data Cleaning'[Department]),[Department Attrition Rate],DESC)
+RETURN
+CONCATENATEX(DeptTable,'Data Cleaning'[Department],",")
+
+Lowest Attrition Department = VAR DeptTable =FILTER(VALUES('Data Cleaning'[Department]),NOT ISBLANK('Data Cleaning'[Department])
+&& 'Data Cleaning'[Department] <> "")
+VAR LowestDept =TOPN(1,DeptTable,[Department Attrition Rate],ASC)
+RETURN CONCATENATEX(LowestDept,'Data Cleaning'[Department],", ")
+
+Highest Average Compensation = MAXX(VALUES('Data Cleaning'[Department]),[Average Compensation])
 
 Highest Compensation Department = VAR DeptTable =TOPN( 1,VALUES('Data Cleaning'[Department]),[Average Compensation],DESC)
 RETURN
