@@ -4,25 +4,6 @@
 ### Project Domain
 HR Workforce Analytics
 
-**Prerequisites:**
-- Basic understanding of Microsoft Excel.
-- Basic familiarity with Power BI is helpful.
-- Microsoft Power BI Desktop to open and interact with the .pbix file, if included in the repository.
-
-## Project Learning Objectives
-
-This project is designed to demonstrate the practical application of Microsoft Excel and Power BI in HR analytics. Through this project, beginners and students can learn:
-
-- How to select and understand a dataset for business analysis.
-- How to clean and preprocess raw data using Microsoft Excel.
-- How to handle duplicate records, missing values and inconsistent data.
-- How to create calculated and derived columns for analysis.
-- How to prepare and transform data for Power BI reporting.
-- How to create DAX measures to calculate key HR metrics.
-- How to design interactive dashboards using appropriate visualizations and slicers.
-- How to analyze workforce distribution, compensation and employee attrition.
-- How to interpret analytical findings and communicate meaningful business insights.
-
 ### Dataset Description
 The project uses an HR Employee Dataset containing employee-related information for workforce analysis. It supports the exploration of employee demographics, departmental distribution, compensation, performance and attrition trends, depending on the available fields.
 
@@ -38,6 +19,25 @@ The dataset was selected because of its relevance to workforce analytics and its
 ### Project Tools
 - Microsoft Excel – Data cleaning and preprocessing
 - Power BI – Data modelling, DAX calculations and interactive dashboard development
+
+**Prerequisites:**
+- Basic understanding of Microsoft Excel.
+- Basic familiarity with Power BI is helpful.
+- Microsoft Power BI Desktop to open and interact with the .pbix file, if included in the repository.
+
+### Project Learning Objectives
+
+This project is designed to demonstrate the practical application of Microsoft Excel and Power BI in HR analytics. Through this project, beginners and students can learn:
+
+- How to select and understand a dataset for business analysis.
+- How to clean and preprocess raw data using Microsoft Excel.
+- How to handle duplicate records, missing values and inconsistent data.
+- How to create calculated and derived columns for analysis.
+- How to prepare and transform data for Power BI reporting.
+- How to create DAX measures to calculate key HR metrics.
+- How to design interactive dashboards using appropriate visualizations and slicers.
+- How to analyze workforce distribution, compensation and employee attrition.
+- How to interpret analytical findings and communicate meaningful business insights.
 
   ## 2. Data Preprocessing Using Microsoft Excel
 
