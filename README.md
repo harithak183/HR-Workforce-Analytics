@@ -366,7 +366,12 @@ Created DAX measures to calculate workforce KPIs and support dashboard visualiza
 | Average Compensation | Calculates average employee compensation. |
 | Average Basic Salary | Calculates the average basic salary of employees using the cleaned basic salary column. |
 | Highest Compensation | Identifies the highest total compensation among employees. | 
-| Median Compensation| | Calculates the middle value of total compensation when employee compensation values are arranged in ascending order.|
+| Median Compensation| | Calculates the middle value of total compensation when employee compensation values are arranged                           in ascending order. |
+|Department Attrition Rate |	Calculates the attrition rate for each department. |
+|Average Department Attrition Rate |	Calculates the average attrition rate across departments.|
+| Highest Attrition Department | Identifies the department with the highest attrition rate. |
+| Lowest Attrition Department | Identifies the department with the lowest attrition rate. |
+| Highest Average Compensation |	Identifies the highest average compensation across departments. |
 
 **Example DAX calculations:**
 
@@ -380,7 +385,7 @@ CALCULATE(
     'Data Cleaning'[Employment Status] = "Active"
 )
 
-Employees Exited =
+Exited Employees =
 CALCULATE(
     COUNTROWS('Data Cleaning'),
     'Data Cleaning'[Employment Status] = "Exited"
@@ -404,6 +409,8 @@ MEDIAN('Data Cleaning'[Total Compensation])
 
 Average Basic Salary =
 AVERAGE('Data Cleaning'[Cleaned Basic Salary])
+
+Average Department Attrition Rate = AVERAGEX(VALUES('Data Cleaning'[Department]),[Department Attrition Rate])
 ```
 
 ### 5. Key Business Findings
