@@ -428,7 +428,7 @@ The analysis provides insights into the following areas:
 
 ### 4.6 Advanced Attrition Insights
 
-4.6.1 Key Influencers – Employee Attrition Analysis
+#### 4.6.1 Key Influencers – Employee Attrition Analysis
 
 The Key Influencers visual was used to identify employee attributes associated with an Exited employment status.
 
@@ -452,7 +452,7 @@ Key Observation: Salary Band 1 emerged as the strongest influencer, followed by 
 
 Note: These findings represent statistical associations identified by Power BI's Key Influencers visual. They do not establish causal relationships or prove that these factors directly cause employee attrition.
 
-4.6.2 Top Segments – Employee Attrition Analysis
+#### 4.6.2 Top Segments – Employee Attrition Analysis
 
 The Top Segments analysis identified two employee segments based on their likelihood of having an Exited employment status.
 
